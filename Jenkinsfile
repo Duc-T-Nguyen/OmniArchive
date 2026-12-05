@@ -11,27 +11,27 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Building...'
+                echo 'Building the application...'
                 sh 'mvn -B clean package -DskipTests'
             }
         }
         stage('Test') {
             steps {
-                echo 'Testing...'
+                echo 'Running tests...'
                 sh 'mvn -B test'
             }
             post {
                 always {
-                    junit '**/target/surefire-reports/*.xml',
-                    allowEmptyResults: true,
+                    junit testResults: 'target/surefire-reports/TEST-*.xml',
+                    allowEmptyResults: true
                 }
             }
         }
-        
+
         stage('Archive') {
             steps {
-                echo 'Archiving...'
-                archiveArtifacts artifacts: '**/target/*.jar', 
+                echo 'Archiving the application JAR...'
+                archiveArtifacts artifacts: 'target/*.jar',
                 fingerprint: true
             }
         }
