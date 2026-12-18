@@ -35,8 +35,6 @@ export interface Profile {
   brand: string;
   headline: string;
   roles: string[];
-  location: string;
-  availability: string;
   email: string;
   github: string;
   linkedin: string;
@@ -59,7 +57,6 @@ export interface ResumeProjectItem {
 export interface EducationItem {
   institution: string;
   degree: string;
-  location: string;
   period: string;
   details: string[];
 }

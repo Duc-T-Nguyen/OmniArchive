@@ -97,7 +97,7 @@ export default function HomePage() {
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-ink-secondary">
               Review my interactive, print-ready resume or reach out directly to discuss
-              engineering opportunities and collaborations.
+              technical projects and collaborations.
             </p>
           </div>
 

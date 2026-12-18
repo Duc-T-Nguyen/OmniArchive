@@ -5,7 +5,7 @@ OmniArchive is a personal software engineering portfolio and interactive resume 
 ## Features
 
 - **Multi-Page Architecture**: Dedicated routes for the Landing Page (`/`), About (`/about`), Projects (`/projects`), Skills (`/skills`), Resume (`/resume`), and Contact (`/contact`).
-- **Soft Light & Vintage Coffee House Dark Mode**: Low-glare, high-contrast color palettes (`data-theme="light"` soft light mode and `data-theme="dark"` vintage espresso/walnut/caramel dark mode) with an accessible segmented toggle in the navigation bar, `localStorage` persistence, and system `prefers-color-scheme` detection without flash-of-unstyled-content (FOUC).
+- **Soft Light & Tokyo Nightlife Dark Mode**: Contrasting dual themes (`data-theme="light"` soft warm oat/parchment light mode and `data-theme="dark"` sharp Tokyo Nightlife midnight-indigo, electric cyan, and neon violet dark mode) with an accessible segmented toggle in the navigation bar, `localStorage` persistence, and system `prefers-color-scheme` detection without flash-of-unstyled-content (FOUC).
 - **Searchable Projects Explorer**: Real-time search bar, category filter tabs (`AI & ML`, `Full-Stack`, `Systems & Networking`, `CLI & Algorithms`), collapsible technology tag filters, and URL query support (`/projects?search=...`).
 - **Structured Skills Matrix**: Domain-grouped skills with unified search, category filters, and clickable project badges that cross-link directly into the filtered Projects view.
 - **Interactive & Print-Ready Resume**: Clean software engineering resume layout with a built-in **Print / Save PDF** action (`@media print` rules automatically hide chrome such as the navbar and footer).

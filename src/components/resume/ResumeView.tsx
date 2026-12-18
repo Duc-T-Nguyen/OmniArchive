@@ -6,14 +6,11 @@ export default function ResumeView() {
     <article className="surface-card print-sheet rounded-2xl p-6 sm:p-10">
       {/* Resume Header */}
       <header className="border-b border-line pb-6">
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
-              {profile.name}
-            </h2>
-            <p className="mt-1 text-sm font-medium text-accent">{profile.headline}</p>
-          </div>
-          <p className="font-mono text-xs text-ink-muted">{profile.location}</p>
+        <div>
+          <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            {profile.name}
+          </h2>
+          <p className="mt-1 text-sm font-medium text-accent">{profile.headline}</p>
         </div>
 
         <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-1.5 font-mono text-xs text-ink-secondary">
@@ -128,7 +125,7 @@ export default function ResumeView() {
               <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
                 <h4 className="text-base font-semibold text-ink">{edu.institution}</h4>
                 <span className="font-mono text-xs text-ink-muted">
-                  {edu.location} · {edu.period}
+                  {edu.period}
                 </span>
               </div>
               <p className="mt-0.5 text-sm font-medium text-ink-secondary">{edu.degree}</p>

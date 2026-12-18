@@ -2,43 +2,44 @@
 
 :root,
 html[data-theme="light"] {
-  --bg-canvas: #f7f8fa;
-  --bg-surface: #ffffff;
-  --bg-subtle: #eef1f6;
-  --bg-hover: #e5eaf2;
-  --text-primary: #111827;
-  --text-secondary: #475569;
-  --text-muted: #64748b;
-  --border-subtle: #e2e8f0;
-  --border-strong: #cbd5e1;
-  --accent: #0f766e;
-  --accent-hover: #115e59;
-  --accent-soft: rgba(15, 118, 110, 0.1);
-  --accent-border: rgba(15, 118, 110, 0.28);
-  --accent-contrast: #ffffff;
-  --nav-bg: rgba(247, 248, 250, 0.86);
-  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 18px rgba(15, 23, 42, 0.04);
+  /* Soft Warm Oat & Parchment Light Palette */
+  --bg-canvas: #f6f3ee;
+  --bg-surface: #fbf9f5;
+  --bg-subtle: #ede7dd;
+  --bg-hover: #e4dccf;
+  --text-primary: #2b241f;
+  --text-secondary: #5e534a;
+  --text-muted: #82766b;
+  --border-subtle: #e3dbd0;
+  --border-strong: #cfc4b5;
+  --accent: #8c6244;
+  --accent-hover: #734f36;
+  --accent-soft: rgba(140, 98, 68, 0.1);
+  --accent-border: rgba(140, 98, 68, 0.24);
+  --accent-contrast: #fbf9f5;
+  --nav-bg: rgba(246, 243, 238, 0.88);
+  --shadow-card: 0 1px 2px rgba(43, 36, 31, 0.04), 0 6px 16px rgba(43, 36, 31, 0.03);
   color-scheme: light;
 }
 
 html[data-theme="dark"] {
-  /* Vintage Coffee House — limited soft espresso, walnut, cream & caramel palette */
-  --bg-canvas: #1a1512;
-  --bg-surface: #231d19;
-  --bg-subtle: #2c241f;
-  --bg-hover: #362c25;
-  --text-primary: #ede4d8;
-  --text-secondary: #bfb2a3;
-  --text-muted: #938577;
-  --border-subtle: rgba(237, 228, 216, 0.09);
-  --border-strong: rgba(237, 228, 216, 0.18);
-  --accent: #c89f72;
-  --accent-hover: #d6b289;
-  --accent-soft: rgba(200, 159, 114, 0.14);
-  --accent-border: rgba(200, 159, 114, 0.3);
-  --accent-contrast: #1a1512;
-  --nav-bg: rgba(26, 21, 18, 0.88);
-  --shadow-card: 0 1px 2px rgba(10, 7, 5, 0.3), 0 8px 24px rgba(10, 7, 5, 0.25);
+  /* Tokyo Nightlife — sharp midnight indigo, electric cyan & neon violet */
+  --bg-canvas: #11131e;
+  --bg-surface: #181b2a;
+  --bg-subtle: #20253a;
+  --bg-hover: #2a314c;
+  --text-primary: #e6ecff;
+  --text-secondary: #a9b1d6;
+  --text-muted: #707bb0;
+  --border-subtle: rgba(122, 162, 247, 0.16);
+  --border-strong: rgba(125, 207, 255, 0.34);
+  --accent: #7dcfff;
+  --accent-hover: #bb9af7;
+  --accent-soft: rgba(125, 207, 255, 0.13);
+  --accent-border: rgba(187, 154, 247, 0.38);
+  --accent-contrast: #0f111a;
+  --nav-bg: rgba(17, 19, 30, 0.9);
+  --shadow-card: 0 1px 0 rgba(125, 207, 255, 0.08), 0 8px 28px rgba(5, 7, 15, 0.55);
   color-scheme: dark;
 }
 
@@ -72,6 +73,13 @@ body {
   line-height: 1.65;
   overflow-x: hidden;
   transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+html[data-theme="dark"] body {
+  background-image:
+    radial-gradient(ellipse 75% 38% at 50% -8%, rgba(187, 154, 247, 0.13), transparent 65%),
+    radial-gradient(ellipse 45% 30% at 88% 12%, rgba(125, 207, 255, 0.09), transparent 60%);
+  background-attachment: fixed;
 }
 
 ::selection {
