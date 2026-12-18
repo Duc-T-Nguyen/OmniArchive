@@ -18,16 +18,8 @@ export default function HeroSection() {
     <section className="relative overflow-hidden border-b border-line">
       <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <div className="max-w-3xl">
-          {/* Availability Badge */}
-          <div className="inline-flex items-center gap-2 rounded-full border border-accent-border bg-accent-soft px-3.5 py-1 text-xs font-medium text-accent">
-            <span className="h-2 w-2 rounded-full bg-accent" aria-hidden="true" />
-            <span>{profile.availability}</span>
-            <span className="text-ink-muted">·</span>
-            <span className="text-ink-secondary">{profile.location}</span>
-          </div>
-
           {/* Main Headline */}
-          <h1 className="mt-6 text-4xl font-bold tracking-tight text-ink sm:text-5xl lg:text-6xl">
+          <h1 className="text-4xl font-bold tracking-tight text-ink sm:text-5xl lg:text-6xl">
             Hi, I&apos;m <span className="text-accent">{profile.name}</span>.
           </h1>
 
@@ -81,12 +73,11 @@ export default function HeroSection() {
         </div>
 
         {/* Quick Overview Strip */}
-        <div className="mt-14 grid grid-cols-2 gap-4 border-t border-line pt-8 sm:grid-cols-4">
+        <div className="mt-14 grid grid-cols-1 gap-4 border-t border-line pt-8 sm:grid-cols-3">
           {[
             { label: "Focus", value: "Full-Stack & AI/ML" },
             { label: "Primary Stack", value: "TypeScript · Python" },
             { label: "Cloud & Infra", value: "AWS · Docker · CI/CD" },
-            { label: "Location", value: profile.location },
           ].map((stat) => (
             <div key={stat.label}>
               <p className="font-mono text-xs uppercase tracking-wider text-ink-muted">

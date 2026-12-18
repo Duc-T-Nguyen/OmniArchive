@@ -2,12 +2,11 @@ import type { ResumeData } from "@/types/portfolio";
 
 export const resumeData: ResumeData = {
   summary:
-    "Software Engineer based in Dallas County, TX specializing in full-stack web applications, applied machine learning, and cloud infrastructure. Experienced in delivering production-ready TypeScript/Next.js applications, Python/FastAPI ML services, distributed networking systems, and containerized CI/CD workflows.",
+    "Software Engineer specializing in full-stack web applications, applied machine learning, and cloud infrastructure. Experienced in delivering production-ready TypeScript/Next.js applications, Python/FastAPI ML services, distributed networking systems, and containerized CI/CD workflows.",
   education: [
     {
       institution: "The University of Texas at Dallas",
       degree: "B.S. in Computer Science / Software Engineering",
-      location: "Richardson, TX",
       period: "UT Dallas EPICS Contributor",
       details: [
         "Collaborated within UT Dallas EPICS (Engineering Projects in Community Service) on the Reading Huddle full-stack platform.",

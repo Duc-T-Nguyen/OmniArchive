@@ -60,17 +60,15 @@ export default function AboutPage() {
             </h2>
             <dl className="mt-4 space-y-4 text-sm">
               <div className="border-b border-line pb-3">
-                <dt className="font-mono text-xs text-ink-muted">Location</dt>
-                <dd className="mt-1 font-medium text-ink">{profile.location}</dd>
-              </div>
-              <div className="border-b border-line pb-3">
-                <dt className="font-mono text-xs text-ink-muted">Status</dt>
-                <dd className="mt-1 font-medium text-ink">{profile.availability}</dd>
-              </div>
-              <div className="border-b border-line pb-3">
                 <dt className="font-mono text-xs text-ink-muted">Primary Languages</dt>
                 <dd className="mt-1 font-medium text-ink">
                   Python, TypeScript, Java, C++
+                </dd>
+              </div>
+              <div className="border-b border-line pb-3">
+                <dt className="font-mono text-xs text-ink-muted">Core Domains</dt>
+                <dd className="mt-1 font-medium text-ink">
+                  Full-Stack Web, AI/ML, Systems &amp; Cloud
                 </dd>
               </div>
               <div>
