@@ -16,6 +16,26 @@ export const resumeData: ResumeData = {
   ],
   selectedProjects: [
     {
+      name: "Budget Tracker App",
+      role: "Rust Desktop Engineer",
+      techStack: ["Rust", "egui", "eframe", "rusqlite (SQLite)", "Serde"],
+      github: "https://github.com/Duc-T-Nguyen/budgetapp",
+      bullets: [
+        "Built a native desktop budget tracker structured as a multi-crate Rust Cargo workspace separating core domain logic (budget_core) from the egui UI (budget_desktop).",
+        "Implemented category-level income/expense tracking, monthly overspending alerts, annual savings-rate reporting, and local SQLite/JSON persistence.",
+      ],
+    },
+    {
+      name: "Multi-Agent Research System",
+      role: "AI Systems Engineer",
+      techStack: ["Python", "LangGraph", "OpenAI API", "Pydantic", "SQLite", "PostgreSQL", "Pytest"],
+      github: "https://github.com/Duc-T-Nguyen/multi-agent-research-tool",
+      bullets: [
+        "Engineered a stateful multi-agent workflow coordinating Planner, parallel Searcher workers, fan-in Summarizer, Critic with deterministic citation checks, and a Human-in-the-Loop approval gate.",
+        "Added durable SQLite/PostgreSQL checkpointing for pause/resume execution and verified reducers and split routing logic with pytest.",
+      ],
+    },
+    {
       name: "Geospatial Dashboard Chatbot",
       role: "Full-Stack & AI/ML Engineer",
       techStack: ["TypeScript", "Python", "AWS Bedrock", "SageMaker", "Claude Haiku", "Qwen3-VL"],
@@ -72,11 +92,11 @@ export const resumeData: ResumeData = {
     },
     {
       group: "Web & Databases",
-      items: ["Next.js", "React", "Node.js", "Tailwind CSS", "Prisma", "PostgreSQL", "FastAPI", "REST APIs"],
+      items: ["Next.js", "React", "Node.js", "Tailwind CSS", "Prisma", "PostgreSQL", "SQLite", "FastAPI", "REST APIs", "egui"],
     },
     {
       group: "AI / Machine Learning",
-      items: ["YOLOv8", "VLMs (Claude Haiku, Qwen3-VL)", "CNNs", "MetricGAN+", "AWS Bedrock", "AWS SageMaker"],
+      items: ["LangGraph", "OpenAI API", "Pydantic", "YOLOv8", "VLMs (Claude Haiku, Qwen3-VL)", "CNNs", "MetricGAN+", "AWS Bedrock", "AWS SageMaker"],
     },
     {
       group: "Cloud, Systems & DevOps",

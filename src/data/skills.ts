@@ -9,11 +9,16 @@ export const skillCategories: SkillCategory[] = [
       {
         name: "Python",
         projects: [
+          "Multi-Agent Research System",
           "Computer Vision Object Recognition",
           "Geospatial Dashboard Chatbot",
           "Audio Enhancement API",
           "P2P Network Simulation",
         ],
+      },
+      {
+        name: "Rust",
+        projects: ["Budget Tracker App"],
       },
       {
         name: "TypeScript",
@@ -31,9 +36,11 @@ export const skillCategories: SkillCategory[] = [
         name: "C++",
         projects: ["Simple Animal Guessing Game", "Animal Registry System"],
       },
-      { name: "SQL", projects: ["Reading Huddle"] },
+      {
+        name: "SQL",
+        projects: ["Reading Huddle", "Budget Tracker App", "Multi-Agent Research System"],
+      },
       { name: "Go" },
-      { name: "Rust" },
       { name: "Bash" },
     ],
   },
@@ -47,7 +54,9 @@ export const skillCategories: SkillCategory[] = [
       { name: "Tailwind CSS", projects: ["OmniArchive", "Reading Huddle"] },
       { name: "Node.js", projects: ["OmniArchive", "Reading Huddle"] },
       { name: "Prisma ORM", projects: ["Reading Huddle"] },
-      { name: "PostgreSQL", projects: ["Reading Huddle"] },
+      { name: "PostgreSQL", projects: ["Reading Huddle", "Multi-Agent Research System"] },
+      { name: "SQLite / rusqlite", projects: ["Budget Tracker App", "Multi-Agent Research System"] },
+      { name: "egui (Rust Desktop UI)", projects: ["Budget Tracker App"] },
     ],
   },
   {
@@ -68,6 +77,8 @@ export const skillCategories: SkillCategory[] = [
     title: "AI & Machine Learning",
     description: "Computer vision, multimodal LLMs, speech processing, and cloud ML.",
     skills: [
+      { name: "LangGraph & Multi-Agent Systems", projects: ["Multi-Agent Research System"] },
+      { name: "OpenAI API & Pydantic Structured Outputs", projects: ["Multi-Agent Research System"] },
       { name: "AWS Bedrock", projects: ["Geospatial Dashboard Chatbot"] },
       { name: "AWS SageMaker", projects: ["Geospatial Dashboard Chatbot"] },
       { name: "Vision-Language Models (VLMs)", projects: ["Geospatial Dashboard Chatbot"] },
@@ -95,6 +106,7 @@ export const skillCategories: SkillCategory[] = [
     title: "Testing & Reliability",
     description: "Quality assurance, diagnostics, and production readiness practices.",
     skills: [
+      { name: "Pytest", projects: ["Multi-Agent Research System"] },
       { name: "Debugging & Root-Cause Analysis" },
       { name: "Performance Profiling" },
       { name: "JUnit" },

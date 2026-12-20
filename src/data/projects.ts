@@ -4,12 +4,46 @@ export const projectCategories: ProjectCategory[] = [
   "AI & ML",
   "Full-Stack",
   "Systems & Networking",
-  "CLI & Algorithms",
+  "Desktop & CLI",
 ];
 
 export const projects: Project[] = [
   {
     id: 1,
+    slug: "budget-tracker-app",
+    name: "Budget Tracker App",
+    category: "Desktop & CLI",
+    summary: "Native Rust desktop budget tracker built with egui, SQLite, and a multi-crate Cargo workspace.",
+    description:
+      "A native desktop personal finance and budget tracking application built in Rust using egui/eframe, structured as a modular Cargo workspace (budget_core and budget_desktop) with local SQLite and JSON persistence.",
+    highlights: [
+      "Architected a multi-crate Rust workspace separating core domain logic (budget_core) from the egui desktop UI (budget_desktop).",
+      "Implemented category-level income/expense tracking, monthly overspending alerts, annual savings-rate reports, and local persistence with rusqlite and Serde.",
+    ],
+    tags: ["Rust", "egui", "SQLite", "Serde", "Desktop App"],
+    github: "https://github.com/Duc-T-Nguyen/budgetapp",
+    live: null,
+    featured: true,
+  },
+  {
+    id: 2,
+    slug: "multi-agent-research-system",
+    name: "Multi-Agent Research System",
+    category: "AI & ML",
+    summary: "Stateful LangGraph + OpenAI multi-agent research workflow with HITL approval and durable checkpointing.",
+    description:
+      "A stateful multi-agent research pipeline coordinating a Planner, parallel Searcher workers, a fan-in Summarizer, a Critic with deterministic citation checks, and a Human-in-the-Loop (HITL) approval gate.",
+    highlights: [
+      "Orchestrated parallel fan-out/fan-in agent execution with LangGraph StateGraph, OpenAI structured Pydantic outputs, and split routing logic.",
+      "Implemented durable SQLite (dev) and PostgreSQL (prod) checkpointing for pause/resume HITL workflows, backed by pytest unit tests.",
+    ],
+    tags: ["Python", "LangGraph", "OpenAI", "Pydantic", "PostgreSQL", "SQLite", "AI Agents"],
+    github: "https://github.com/Duc-T-Nguyen/multi-agent-research-tool",
+    live: null,
+    featured: true,
+  },
+  {
+    id: 3,
     slug: "computer-vision-object-recognition",
     name: "Computer Vision Object Recognition",
     category: "AI & ML",
@@ -27,7 +61,7 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    id: 2,
+    id: 4,
     slug: "geospatial-dashboard-chatbot",
     name: "Geospatial Dashboard Chatbot",
     category: "AI & ML",
@@ -44,7 +78,7 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    id: 3,
+    id: 5,
     slug: "audio-enhancement-api",
     name: "Audio Enhancement API",
     category: "AI & ML",
@@ -58,10 +92,10 @@ export const projects: Project[] = [
     tags: ["Python", "FastAPI", "Wiener Filter", "MetricGAN+", "REST APIs"],
     github: "https://github.com/Duc-T-Nguyen/speech-enhancement",
     live: null,
-    featured: true,
+    featured: false,
   },
   {
-    id: 4,
+    id: 6,
     slug: "p2p-network-simulation",
     name: "P2P Network Simulation",
     category: "Systems & Networking",
@@ -78,7 +112,7 @@ export const projects: Project[] = [
     featured: false,
   },
   {
-    id: 5,
+    id: 7,
     slug: "reading-huddle",
     name: "Reading Huddle",
     category: "Full-Stack",
@@ -92,10 +126,10 @@ export const projects: Project[] = [
     tags: ["TypeScript", "Next.js", "Tailwind CSS", "Prisma", "PostgreSQL"],
     github: "https://github.com/UTDallasEPICS/Reading-MLK-Project",
     live: null,
-    featured: true,
+    featured: false,
   },
   {
-    id: 6,
+    id: 8,
     slug: "omniarchive",
     name: "OmniArchive",
     category: "Full-Stack",
@@ -112,10 +146,10 @@ export const projects: Project[] = [
     featured: false,
   },
   {
-    id: 7,
+    id: 9,
     slug: "animal-registry-system",
     name: "Animal Registry System",
-    category: "CLI & Algorithms",
+    category: "Desktop & CLI",
     summary: "C++ command-line registry for managing and querying cat and dog records.",
     description:
       "A structured command-line application written in C++ for managing a registry of cats and dogs, supporting record creation, listing, and fast lookup.",
@@ -128,10 +162,10 @@ export const projects: Project[] = [
     featured: false,
   },
   {
-    id: 8,
+    id: 10,
     slug: "simple-animal-guessing-game",
     name: "Simple Animal Guessing Game",
-    category: "CLI & Algorithms",
+    category: "Desktop & CLI",
     summary: "Interactive decision-tree guessing game built in C++.",
     description:
       "An interactive C++ game leveraging binary decision trees where players identify animals through a series of adaptive yes/no clues.",

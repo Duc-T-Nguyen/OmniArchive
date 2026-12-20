@@ -2,7 +2,7 @@ export type ProjectCategory =
   | "AI & ML"
   | "Full-Stack"
   | "Systems & Networking"
-  | "CLI & Algorithms";
+  | "Desktop & CLI";
 
 export interface Project {
   id: number;
